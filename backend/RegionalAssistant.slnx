@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="RegionalAssistant.Api/RegionalAssistant.Api.csproj" />
+  <Project Path="RegionalAssistant.Tests/RegionalAssistant.Tests.csproj" />
+</Solution>

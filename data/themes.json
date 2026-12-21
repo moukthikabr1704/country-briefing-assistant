@@ -1,0 +1,58 @@
+[
+  {
+    "id": "youth-employment",
+    "triggers": ["unemployment", "jobs", "employment", "jobless", "skills", "apprenticeships", "training", "workforce", "careers"],
+    "aliases": ["employers", "workers", "hire", "recruit", "vacancies", "wages", "qualified", "qualifications", "graduates", "school leavers", "vocational", "certification", "mentoring", "firms"],
+    "related": ["apprentice", "placement", "employers", "youth", "young", "hires", "retraining"],
+    "priority": "Help young people into work through training with local employers"
+  },
+  {
+    "id": "transport",
+    "triggers": ["transport", "roads", "routes", "transit", "connectivity", "freight", "ferry", "travel"],
+    "aliases": ["connected", "highway", "bridge", "trucks", "hauliers", "bus", "vehicles", "lorries", "remote", "isolated", "closures", "drive", "deliver"],
+    "related": ["closures", "resurfacing", "culverts", "haulier", "rail", "access"],
+    "priority": "Keep rural communities connected to markets all year"
+  },
+  {
+    "id": "flooding",
+    "triggers": ["flooding", "floods", "drainage", "storms", "surge", "flooded"],
+    "aliases": ["alerts", "warnings", "sms", "text message", "inundated", "evacuation", "rain", "culverts", "ditches"],
+    "related": ["channels", "warnings", "clearance", "seawall"],
+    "priority": "Reduce the damage and disruption caused by seasonal flooding"
+  },
+  {
+    "id": "food-and-farming",
+    "triggers": ["farming", "farmers", "agriculture", "harvest", "crops", "smallholders", "produce", "spoilage"],
+    "aliases": ["food", "rot", "spoil", "waste", "fish", "refrigeration", "cold", "livestock", "growers"],
+    "related": ["perishable", "cold", "storage", "irrigation"],
+    "priority": "Cut crop and produce losses for small-scale farmers"
+  },
+  {
+    "id": "health",
+    "triggers": ["health", "healthcare", "clinics", "doctors", "medical", "hospital", "patients", "nurses"],
+    "aliases": ["treatment", "illness", "hospitals", "midwife", "medicine", "ambulance", "gp"],
+    "related": ["rotating", "care"],
+    "priority": "Improve access to basic health care in rural districts"
+  },
+  {
+    "id": "water",
+    "triggers": ["drought", "water", "irrigation", "reservoirs"],
+    "aliases": ["rainfall", "wells", "thirst", "arid"],
+    "related": ["dry", "seasons"],
+    "priority": "Secure water supply through dry seasons"
+  },
+  {
+    "id": "funding",
+    "triggers": ["funding", "budget", "cost", "afford", "finance", "money", "donor", "pay", "expensive", "cheap"],
+    "aliases": ["price", "grants", "loan", "invest", "spend", "investment", "credits", "co-funding", "subsidy"],
+    "related": ["capital", "credits", "co-funding", "subsidies"],
+    "priority": null
+  },
+  {
+    "id": "measurement",
+    "triggers": ["indicator", "measure", "track", "monitor", "progress", "metrics", "kpi"],
+    "aliases": ["evaluate", "targets", "report", "outcomes", "data", "results", "success"],
+    "related": ["report", "quarterly", "outcome"],
+    "priority": null
+  }
+]

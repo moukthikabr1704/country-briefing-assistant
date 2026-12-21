@@ -1,0 +1,21 @@
+ol { list-style: none; margin: 0; padding: 0; }
+li { border-top: 1px solid var(--line); }
+li:last-child { border-bottom: 1px solid var(--line); }
+summary { display: flex; gap: 12px; padding: 10px 4px; cursor: pointer; list-style: none; }
+summary::-webkit-details-marker { display: none; }
+summary:hover .title { text-decoration: underline; text-underline-offset: 3px; }
+.number {
+  flex: none; display: grid; place-items: center; width: 24px; height: 24px; margin-top: 1px;
+  border: 1px solid var(--muted); border-radius: 50%; color: var(--muted); font-size: 13px; font-weight: 600;
+}
+.number.cited { background: var(--source); border-color: var(--source); color: #fff; }
+.heading { display: block; min-width: 0; }
+.title { display: block; font-weight: 600; line-height: 1.35; }
+.origin, .file { color: var(--muted); font-size: 14px; line-height: 1.4; }
+.origin { display: block; }
+.unverified {
+  display: inline-block; margin-top: 4px; padding: 0 8px; background: var(--caution);
+  border-radius: 3px; font-size: 13px; font-weight: 600;
+}
+details p { margin: 0 4px 10px 40px; font-size: 15px; line-height: 1.55; }
+details[open] { background: var(--shallow); }

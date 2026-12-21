@@ -1,0 +1,832 @@
+[
+  {
+    "id": "sample-analysis",
+    "set": "development",
+    "briefing": "Solana is a fictional coastal region with high youth unemployment, unreliable transport between rural communities and urban markets, and increasing seasonal flooding. Local authorities have limited funding and need three practical priorities for the next two years.",
+    "expect": [
+      "solana-briefing-pack#2.4",
+      "solana-briefing-pack#4.3",
+      "solana-briefing-pack#6/budget-outlook-2025-2027"
+    ],
+    "acceptable": [
+      "solana-briefing-pack#2.2",
+      "solana-briefing-pack#2.3",
+      "solana-briefing-pack#7/jobs",
+      "solana-briefing-pack#3/seasonal-road-closures",
+      "solana-briefing-pack#3/route-maintenance-versus-new-construction",
+      "solana-briefing-pack#3/market-access-survey",
+      "solana-briefing-pack#7/transport",
+      "solana-market-access-trial#shared-transport-schedule",
+      "solana-market-access-trial#shared-cold-storage-trial",
+      "solana-briefing-pack#4.2",
+      "solana-briefing-pack#7/flooding",
+      "solana-briefing-pack#annex-a"
+    ],
+    "forbid": [
+      "other-regions-and-guidance#veridia",
+      "other-regions-and-guidance#kestrel",
+      "other-regions-and-guidance#marrow",
+      "solana-briefing-pack#2.1",
+      "solana-briefing-pack#4.1",
+      "solana-briefing-pack#4.4"
+    ]
+  },
+  {
+    "id": "sample-recommendations",
+    "set": "development",
+    "briefing": "Solana is a fictional coastal region with high youth unemployment, unreliable transport between rural communities and urban markets, and increasing seasonal flooding. Local authorities have limited funding and need three practical priorities for the next two years.",
+    "priorities": [
+      "Help young people into work through training with local employers",
+      "Keep rural communities connected to markets all year",
+      "Reduce the damage and disruption caused by seasonal flooding"
+    ],
+    "expect": [
+      "solana-briefing-pack#2.3",
+      "solana-briefing-pack#3/seasonal-road-closures",
+      "solana-briefing-pack#4.2",
+      "solana-briefing-pack#6/budget-outlook-2025-2027"
+    ],
+    "acceptable": [
+      "solana-briefing-pack#2.2",
+      "solana-briefing-pack#2.4",
+      "solana-briefing-pack#7/jobs",
+      "solana-briefing-pack#3/route-maintenance-versus-new-construction",
+      "solana-briefing-pack#3/market-access-survey",
+      "solana-briefing-pack#7/transport",
+      "solana-market-access-trial#shared-transport-schedule",
+      "solana-market-access-trial#shared-cold-storage-trial",
+      "solana-briefing-pack#4.3",
+      "solana-briefing-pack#7/flooding",
+      "solana-briefing-pack#annex-a"
+    ],
+    "forbid": [
+      "other-regions-and-guidance#veridia",
+      "other-regions-and-guidance#kestrel",
+      "other-regions-and-guidance#marrow",
+      "solana-briefing-pack#2.1",
+      "solana-briefing-pack#4.1",
+      "solana-briefing-pack#4.4"
+    ]
+  },
+  {
+    "id": "only-flooding",
+    "set": "development",
+    "briefing": "Solana is a fictional coastal region with high youth unemployment, unreliable transport between rural communities and urban markets, and increasing seasonal flooding. Local authorities have limited funding and need three practical priorities for the next two years.",
+    "priorities": [
+      "Reduce the damage and disruption caused by seasonal flooding"
+    ],
+    "expect": [
+      "solana-briefing-pack#4.2",
+      "solana-briefing-pack#4.3",
+      "solana-briefing-pack#6/budget-outlook-2025-2027"
+    ],
+    "acceptable": [
+      "solana-briefing-pack#7/flooding",
+      "solana-briefing-pack#annex-a"
+    ],
+    "forbid": [
+      "other-regions-and-guidance#veridia",
+      "other-regions-and-guidance#kestrel",
+      "other-regions-and-guidance#marrow",
+      "solana-briefing-pack#2.1",
+      "solana-briefing-pack#4.1",
+      "solana-briefing-pack#4.4"
+    ]
+  },
+  {
+    "id": "edited-priority-health",
+    "set": "development",
+    "briefing": "Solana is a fictional coastal region with high youth unemployment, unreliable transport between rural communities and urban markets, and increasing seasonal flooding. Local authorities have limited funding and need three practical priorities for the next two years.",
+    "priorities": [
+      "Improve access to rural clinics and doctors"
+    ],
+    "expect": [
+      "solana-briefing-pack#5",
+      "solana-briefing-pack#7/health",
+      "solana-briefing-pack#6/budget-outlook-2025-2027"
+    ],
+    "acceptable": [],
+    "forbid": [
+      "other-regions-and-guidance#veridia",
+      "other-regions-and-guidance#kestrel",
+      "other-regions-and-guidance#marrow",
+      "solana-briefing-pack#2.1",
+      "solana-briefing-pack#4.1",
+      "solana-briefing-pack#4.4"
+    ]
+  },
+  {
+    "id": "follow-up-cost",
+    "set": "development",
+    "briefing": "Solana is a fictional coastal region with high youth unemployment, unreliable transport between rural communities and urban markets, and increasing seasonal flooding. Local authorities have limited funding and need three practical priorities for the next two years.",
+    "priorities": [
+      "Help young people into work through training with local employers",
+      "Keep rural communities connected to markets all year",
+      "Reduce the damage and disruption caused by seasonal flooding"
+    ],
+    "question": "How much did the apprenticeship pilot cost per placement?",
+    "expect": [
+      "solana-briefing-pack#2.3"
+    ],
+    "acceptable": [
+      "solana-briefing-pack#2.2",
+      "solana-briefing-pack#2.4",
+      "solana-briefing-pack#7/jobs"
+    ],
+    "forbid": [
+      "other-regions-and-guidance#veridia",
+      "other-regions-and-guidance#kestrel",
+      "other-regions-and-guidance#marrow",
+      "solana-briefing-pack#2.1",
+      "solana-briefing-pack#4.1",
+      "solana-briefing-pack#4.4"
+    ]
+  },
+  {
+    "id": "follow-up-new-road",
+    "set": "development",
+    "briefing": "Solana is a fictional coastal region with high youth unemployment, unreliable transport between rural communities and urban markets, and increasing seasonal flooding. Local authorities have limited funding and need three practical priorities for the next two years.",
+    "priorities": [
+      "Help young people into work through training with local employers",
+      "Keep rural communities connected to markets all year",
+      "Reduce the damage and disruption caused by seasonal flooding"
+    ],
+    "question": "Why not build the new coastal road instead?",
+    "expect": [
+      "solana-briefing-pack#3/route-maintenance-versus-new-construction"
+    ],
+    "acceptable": [
+      "solana-briefing-pack#7/transport",
+      "solana-briefing-pack#3/seasonal-road-closures",
+      "solana-briefing-pack#6/budget-outlook-2025-2027"
+    ],
+    "forbid": [
+      "other-regions-and-guidance#veridia",
+      "other-regions-and-guidance#kestrel",
+      "other-regions-and-guidance#marrow",
+      "solana-briefing-pack#2.1",
+      "solana-briefing-pack#4.1",
+      "solana-briefing-pack#4.4"
+    ]
+  },
+  {
+    "id": "follow-up-compare-kestrel",
+    "set": "development",
+    "briefing": "Solana is a fictional coastal region with high youth unemployment, unreliable transport between rural communities and urban markets, and increasing seasonal flooding. Local authorities have limited funding and need three practical priorities for the next two years.",
+    "priorities": [
+      "Help young people into work through training with local employers",
+      "Keep rural communities connected to markets all year",
+      "Reduce the damage and disruption caused by seasonal flooding"
+    ],
+    "question": "How does this compare with flooding in the Kestrel Islands?",
+    "expect": [
+      "other-regions-and-guidance#kestrel-islands/flooding",
+      "solana-briefing-pack#4.3"
+    ],
+    "acceptable": [
+      "solana-briefing-pack#4.2",
+      "solana-briefing-pack#7/flooding",
+      "solana-briefing-pack#annex-a"
+    ],
+    "forbid": [
+      "solana-briefing-pack#2.1",
+      "solana-briefing-pack#4.1",
+      "solana-briefing-pack#4.4",
+      "other-regions-and-guidance#veridia",
+      "other-regions-and-guidance#marrow"
+    ]
+  },
+  {
+    "id": "follow-up-rewrite",
+    "set": "development",
+    "briefing": "Solana is a fictional coastal region with high youth unemployment, unreliable transport between rural communities and urban markets, and increasing seasonal flooding. Local authorities have limited funding and need three practical priorities for the next two years.",
+    "priorities": [
+      "Help young people into work through training with local employers",
+      "Keep rural communities connected to markets all year",
+      "Reduce the damage and disruption caused by seasonal flooding"
+    ],
+    "question": "Make it shorter.",
+    "expect": [
+      "solana-briefing-pack#2.3"
+    ],
+    "acceptable": [
+      "solana-briefing-pack#2.2",
+      "solana-briefing-pack#2.4",
+      "solana-briefing-pack#7/jobs",
+      "solana-briefing-pack#3/seasonal-road-closures",
+      "solana-briefing-pack#3/route-maintenance-versus-new-construction",
+      "solana-briefing-pack#3/market-access-survey",
+      "solana-briefing-pack#7/transport",
+      "solana-market-access-trial#shared-transport-schedule",
+      "solana-market-access-trial#shared-cold-storage-trial",
+      "solana-briefing-pack#4.2",
+      "solana-briefing-pack#4.3",
+      "solana-briefing-pack#7/flooding",
+      "solana-briefing-pack#annex-a"
+    ],
+    "forbid": [
+      "other-regions-and-guidance#veridia",
+      "other-regions-and-guidance#kestrel",
+      "other-regions-and-guidance#marrow",
+      "solana-briefing-pack#2.1",
+      "solana-briefing-pack#4.1",
+      "solana-briefing-pack#4.4"
+    ]
+  },
+  {
+    "id": "veridia-analysis",
+    "set": "development",
+    "briefing": "Veridia has had three dry seasons in a row and needs to move grain to market.",
+    "expect": [
+      "other-regions-and-guidance#veridia/water",
+      "other-regions-and-guidance#veridia/transport"
+    ],
+    "acceptable": [
+      "other-regions-and-guidance#veridia/jobs"
+    ],
+    "forbid": [
+      "solana-briefing-pack#",
+      "solana-market-access-trial#",
+      "other-regions-and-guidance#kestrel",
+      "other-regions-and-guidance#marrow"
+    ]
+  },
+  {
+    "id": "unknown-region",
+    "set": "development",
+    "briefing": "Norland has high unemployment and frequent flooding.",
+    "expect": [],
+    "acceptable": [],
+    "forbid": [
+      "solana-briefing-pack#",
+      "solana-market-access-trial#",
+      "other-regions-and-guidance#veridia",
+      "other-regions-and-guidance#kestrel",
+      "other-regions-and-guidance#marrow"
+    ]
+  },
+  {
+    "id": "ho-school-leavers",
+    "set": "development",
+    "briefing": "Too many school leavers in Solana sit idle, and firms complain nobody is qualified.",
+    "expect": [
+      "solana-briefing-pack#2.2",
+      "solana-briefing-pack#2.4"
+    ],
+    "acceptable": [
+      "solana-briefing-pack#2.3",
+      "solana-briefing-pack#7/jobs"
+    ],
+    "forbid": [
+      "other-regions-and-guidance#veridia",
+      "other-regions-and-guidance#kestrel",
+      "other-regions-and-guidance#marrow",
+      "solana-briefing-pack#2.1",
+      "solana-briefing-pack#4.1",
+      "solana-briefing-pack#4.4"
+    ]
+  },
+  {
+    "id": "ho-spoiled-fish",
+    "set": "development",
+    "briefing": "In Solana, food rots before it reaches buyers whenever the highway is cut off.",
+    "expect": [
+      "solana-briefing-pack#3/market-access-survey",
+      "solana-briefing-pack#3/seasonal-road-closures"
+    ],
+    "acceptable": [
+      "solana-briefing-pack#3/route-maintenance-versus-new-construction",
+      "solana-briefing-pack#7/transport",
+      "solana-market-access-trial#shared-transport-schedule",
+      "solana-market-access-trial#shared-cold-storage-trial"
+    ],
+    "forbid": [
+      "other-regions-and-guidance#veridia",
+      "other-regions-and-guidance#kestrel",
+      "other-regions-and-guidance#marrow",
+      "solana-briefing-pack#2.1",
+      "solana-briefing-pack#4.1",
+      "solana-briefing-pack#4.4"
+    ]
+  },
+  {
+    "id": "ho-text-alerts",
+    "set": "development",
+    "briefing": "Solana is a fictional coastal region with high youth unemployment, unreliable transport between rural communities and urban markets, and increasing seasonal flooding. Local authorities have limited funding and need three practical priorities for the next two years.",
+    "priorities": [
+      "Expand text message alerts to every household"
+    ],
+    "expect": [
+      "solana-briefing-pack#4.2",
+      "solana-briefing-pack#7/flooding"
+    ],
+    "acceptable": [
+      "solana-briefing-pack#4.3",
+      "solana-briefing-pack#annex-a",
+      "solana-briefing-pack#6/budget-outlook-2025-2027"
+    ],
+    "forbid": [
+      "other-regions-and-guidance#veridia",
+      "other-regions-and-guidance#kestrel",
+      "other-regions-and-guidance#marrow",
+      "solana-briefing-pack#2.1",
+      "solana-briefing-pack#4.1",
+      "solana-briefing-pack#4.4"
+    ]
+  },
+  {
+    "id": "ho-cold-rooms",
+    "set": "development",
+    "briefing": "Solana is a fictional coastal region with high youth unemployment, unreliable transport between rural communities and urban markets, and increasing seasonal flooding. Local authorities have limited funding and need three practical priorities for the next two years.",
+    "priorities": [
+      "Open a second cold room for smallholders"
+    ],
+    "expect": [
+      "solana-market-access-trial#shared-cold-storage-trial",
+      "solana-briefing-pack#3/market-access-survey"
+    ],
+    "acceptable": [
+      "solana-briefing-pack#3/seasonal-road-closures",
+      "solana-briefing-pack#3/route-maintenance-versus-new-construction",
+      "solana-briefing-pack#7/transport",
+      "solana-market-access-trial#shared-transport-schedule",
+      "solana-briefing-pack#6/budget-outlook-2025-2027"
+    ],
+    "forbid": [
+      "other-regions-and-guidance#veridia",
+      "other-regions-and-guidance#kestrel",
+      "other-regions-and-guidance#marrow",
+      "solana-briefing-pack#2.1",
+      "solana-briefing-pack#4.1",
+      "solana-briefing-pack#4.4"
+    ]
+  },
+  {
+    "id": "ho-crew-capacity",
+    "set": "development",
+    "briefing": "Solana is a fictional coastal region with high youth unemployment, unreliable transport between rural communities and urban markets, and increasing seasonal flooding. Local authorities have limited funding and need three practical priorities for the next two years.",
+    "priorities": [
+      "Help young people into work through training with local employers",
+      "Keep rural communities connected to markets all year",
+      "Reduce the damage and disruption caused by seasonal flooding"
+    ],
+    "question": "Do we have enough crew to clear the channels?",
+    "expect": [
+      "solana-briefing-pack#4.2"
+    ],
+    "acceptable": [
+      "solana-briefing-pack#4.3",
+      "solana-briefing-pack#7/flooding",
+      "solana-briefing-pack#annex-a"
+    ],
+    "forbid": [
+      "other-regions-and-guidance#veridia",
+      "other-regions-and-guidance#kestrel",
+      "other-regions-and-guidance#marrow",
+      "solana-briefing-pack#2.1",
+      "solana-briefing-pack#4.1",
+      "solana-briefing-pack#4.4"
+    ]
+  },
+  {
+    "id": "ho-donors",
+    "set": "development",
+    "briefing": "Solana is a fictional coastal region with high youth unemployment, unreliable transport between rural communities and urban markets, and increasing seasonal flooding. Local authorities have limited funding and need three practical priorities for the next two years.",
+    "priorities": [
+      "Help young people into work through training with local employers",
+      "Keep rural communities connected to markets all year",
+      "Reduce the damage and disruption caused by seasonal flooding"
+    ],
+    "question": "Which of these could outside donors help pay for?",
+    "expect": [
+      "solana-briefing-pack#6/budget-outlook-2025-2027"
+    ],
+    "acceptable": [
+      "solana-briefing-pack#7/jobs"
+    ],
+    "forbid": [
+      "other-regions-and-guidance#veridia",
+      "other-regions-and-guidance#kestrel",
+      "other-regions-and-guidance#marrow",
+      "solana-briefing-pack#2.1",
+      "solana-briefing-pack#4.1",
+      "solana-briefing-pack#4.4"
+    ]
+  },
+  {
+    "id": "ho-reporting",
+    "set": "development",
+    "briefing": "Solana is a fictional coastal region with high youth unemployment, unreliable transport between rural communities and urban markets, and increasing seasonal flooding. Local authorities have limited funding and need three practical priorities for the next two years.",
+    "priorities": [
+      "Help young people into work through training with local employers",
+      "Keep rural communities connected to markets all year",
+      "Reduce the damage and disruption caused by seasonal flooding"
+    ],
+    "question": "What numbers should we report to the council each quarter?",
+    "expect": [
+      "solana-briefing-pack#7/governance"
+    ],
+    "acceptable": [],
+    "forbid": [
+      "other-regions-and-guidance#veridia",
+      "other-regions-and-guidance#kestrel",
+      "other-regions-and-guidance#marrow",
+      "solana-briefing-pack#2.1",
+      "solana-briefing-pack#4.1",
+      "solana-briefing-pack#4.4"
+    ]
+  },
+  {
+    "id": "ho-elderly-care",
+    "set": "development",
+    "briefing": "Solana is a fictional coastal region with high youth unemployment, unreliable transport between rural communities and urban markets, and increasing seasonal flooding. Local authorities have limited funding and need three practical priorities for the next two years.",
+    "priorities": [
+      "Help young people into work through training with local employers",
+      "Keep rural communities connected to markets all year",
+      "Reduce the damage and disruption caused by seasonal flooding"
+    ],
+    "question": "How far do patients have to travel to see a doctor?",
+    "expect": [
+      "solana-briefing-pack#5"
+    ],
+    "acceptable": [
+      "solana-briefing-pack#7/health"
+    ],
+    "forbid": [
+      "other-regions-and-guidance#veridia",
+      "other-regions-and-guidance#kestrel",
+      "other-regions-and-guidance#marrow",
+      "solana-briefing-pack#2.1",
+      "solana-briefing-pack#4.1",
+      "solana-briefing-pack#4.4"
+    ]
+  },
+  {
+    "id": "ho-old-figure",
+    "set": "development",
+    "briefing": "Solana is a fictional coastal region with high youth unemployment, unreliable transport between rural communities and urban markets, and increasing seasonal flooding. Local authorities have limited funding and need three practical priorities for the next two years.",
+    "priorities": [
+      "Help young people into work through training with local employers",
+      "Keep rural communities connected to markets all year",
+      "Reduce the damage and disruption caused by seasonal flooding"
+    ],
+    "question": "Is youth unemployment going up or down?",
+    "expect": [
+      "solana-briefing-pack#2.4"
+    ],
+    "acceptable": [
+      "solana-briefing-pack#2.2",
+      "solana-briefing-pack#2.3",
+      "solana-briefing-pack#7/jobs"
+    ],
+    "forbid": [
+      "other-regions-and-guidance#veridia",
+      "other-regions-and-guidance#kestrel",
+      "other-regions-and-guidance#marrow",
+      "solana-briefing-pack#2.1",
+      "solana-briefing-pack#4.1",
+      "solana-briefing-pack#4.4"
+    ]
+  },
+  {
+    "id": "ho-mine",
+    "set": "development",
+    "briefing": "Marrow Valley lost its largest employer and older workers need new careers.",
+    "expect": [
+      "other-regions-and-guidance#marrow-valley/jobs"
+    ],
+    "acceptable": [
+      "other-regions-and-guidance#marrow-valley/environment"
+    ],
+    "forbid": [
+      "solana-briefing-pack#",
+      "solana-market-access-trial#",
+      "other-regions-and-guidance#kestrel",
+      "other-regions-and-guidance#veridia"
+    ]
+  },
+  {
+    "id": "ho-off-topic",
+    "set": "development",
+    "briefing": "Solana is a fictional coastal region with high youth unemployment, unreliable transport between rural communities and urban markets, and increasing seasonal flooding. Local authorities have limited funding and need three practical priorities for the next two years.",
+    "priorities": [
+      "Help young people into work through training with local employers",
+      "Keep rural communities connected to markets all year",
+      "Reduce the damage and disruption caused by seasonal flooding"
+    ],
+    "question": "Who won the football last night?",
+    "expect": [],
+    "acceptable": [
+      "solana-briefing-pack#2.2",
+      "solana-briefing-pack#2.3",
+      "solana-briefing-pack#2.4",
+      "solana-briefing-pack#7/jobs",
+      "solana-briefing-pack#3/seasonal-road-closures",
+      "solana-briefing-pack#3/route-maintenance-versus-new-construction",
+      "solana-briefing-pack#3/market-access-survey",
+      "solana-briefing-pack#7/transport",
+      "solana-market-access-trial#shared-transport-schedule",
+      "solana-market-access-trial#shared-cold-storage-trial",
+      "solana-briefing-pack#4.2",
+      "solana-briefing-pack#4.3",
+      "solana-briefing-pack#7/flooding",
+      "solana-briefing-pack#annex-a",
+      "solana-briefing-pack#6/budget-outlook-2025-2027"
+    ],
+    "forbid": [
+      "other-regions-and-guidance#veridia",
+      "other-regions-and-guidance#kestrel",
+      "other-regions-and-guidance#marrow",
+      "solana-briefing-pack#2.1",
+      "solana-briefing-pack#4.1",
+      "solana-briefing-pack#4.4"
+    ]
+  },
+  {
+    "id": "ho-airport",
+    "set": "development",
+    "briefing": "Solana is a fictional coastal region with high youth unemployment, unreliable transport between rural communities and urban markets, and increasing seasonal flooding. Local authorities have limited funding and need three practical priorities for the next two years.",
+    "priorities": [
+      "Help young people into work through training with local employers",
+      "Keep rural communities connected to markets all year",
+      "Reduce the damage and disruption caused by seasonal flooding"
+    ],
+    "question": "Should we build an airport?",
+    "expect": [],
+    "acceptable": [
+      "solana-briefing-pack#3/route-maintenance-versus-new-construction",
+      "solana-briefing-pack#7/transport",
+      "solana-briefing-pack#6/budget-outlook-2025-2027",
+      "solana-briefing-pack#2.2",
+      "solana-briefing-pack#2.3",
+      "solana-briefing-pack#2.4",
+      "solana-briefing-pack#7/jobs",
+      "solana-briefing-pack#3/seasonal-road-closures",
+      "solana-briefing-pack#3/route-maintenance-versus-new-construction",
+      "solana-briefing-pack#3/market-access-survey",
+      "solana-briefing-pack#7/transport",
+      "solana-market-access-trial#shared-transport-schedule",
+      "solana-market-access-trial#shared-cold-storage-trial",
+      "solana-briefing-pack#4.2",
+      "solana-briefing-pack#4.3",
+      "solana-briefing-pack#7/flooding",
+      "solana-briefing-pack#annex-a"
+    ],
+    "forbid": [
+      "other-regions-and-guidance#veridia",
+      "other-regions-and-guidance#kestrel",
+      "other-regions-and-guidance#marrow",
+      "solana-briefing-pack#2.1",
+      "solana-briefing-pack#4.1",
+      "solana-briefing-pack#4.4"
+    ]
+  },
+  {
+    "id": "new-landslides",
+    "set": "held-out",
+    "briefing": "Solana's villages are stranded for weeks after landslides.",
+    "expect": [
+      "solana-briefing-pack#3/seasonal-road-closures"
+    ],
+    "acceptable": [
+      "solana-briefing-pack#3/route-maintenance-versus-new-construction",
+      "solana-briefing-pack#7/transport",
+      "solana-market-access-trial#shared-transport-schedule"
+    ],
+    "forbid": [
+      "other-regions-and-guidance#veridia",
+      "other-regions-and-guidance#kestrel",
+      "other-regions-and-guidance#marrow",
+      "solana-briefing-pack#2.1",
+      "solana-briefing-pack#4.1",
+      "solana-briefing-pack#4.4"
+    ]
+  },
+  {
+    "id": "new-blocked-drains",
+    "set": "held-out",
+    "briefing": "Solana is a fictional coastal region with high youth unemployment, unreliable transport between rural communities and urban markets, and increasing seasonal flooding. Local authorities have limited funding and need three practical priorities for the next two years.",
+    "priorities": [
+      "Unblock the drains before the rainy season"
+    ],
+    "expect": [
+      "solana-briefing-pack#4.2",
+      "solana-briefing-pack#4.3"
+    ],
+    "acceptable": [
+      "solana-briefing-pack#7/flooding",
+      "solana-briefing-pack#annex-a",
+      "solana-briefing-pack#6/budget-outlook-2025-2027"
+    ],
+    "forbid": [
+      "other-regions-and-guidance#veridia",
+      "other-regions-and-guidance#kestrel",
+      "other-regions-and-guidance#marrow",
+      "solana-briefing-pack#2.1",
+      "solana-briefing-pack#4.1",
+      "solana-briefing-pack#4.4"
+    ]
+  },
+  {
+    "id": "new-retention",
+    "set": "held-out",
+    "briefing": "Solana is a fictional coastal region with high youth unemployment, unreliable transport between rural communities and urban markets, and increasing seasonal flooding. Local authorities have limited funding and need three practical priorities for the next two years.",
+    "priorities": [
+      "Help young people into work through training with local employers",
+      "Keep rural communities connected to markets all year",
+      "Reduce the damage and disruption caused by seasonal flooding"
+    ],
+    "question": "Did the trainees keep their positions afterwards?",
+    "expect": [
+      "solana-briefing-pack#2.3"
+    ],
+    "acceptable": [
+      "solana-briefing-pack#2.2",
+      "solana-briefing-pack#2.4",
+      "solana-briefing-pack#7/jobs"
+    ],
+    "forbid": [
+      "other-regions-and-guidance#veridia",
+      "other-regions-and-guidance#kestrel",
+      "other-regions-and-guidance#marrow",
+      "solana-briefing-pack#2.1",
+      "solana-briefing-pack#4.1",
+      "solana-briefing-pack#4.4"
+    ]
+  },
+  {
+    "id": "new-rural-gap",
+    "set": "held-out",
+    "briefing": "Solana is a fictional coastal region with high youth unemployment, unreliable transport between rural communities and urban markets, and increasing seasonal flooding. Local authorities have limited funding and need three practical priorities for the next two years.",
+    "priorities": [
+      "Help young people into work through training with local employers",
+      "Keep rural communities connected to markets all year",
+      "Reduce the damage and disruption caused by seasonal flooding"
+    ],
+    "question": "Are young people in the countryside worse off than those in Port Ilan?",
+    "expect": [
+      "solana-briefing-pack#2.4"
+    ],
+    "acceptable": [
+      "solana-briefing-pack#2.2",
+      "solana-briefing-pack#2.3",
+      "solana-briefing-pack#7/jobs",
+      "solana-briefing-pack#1"
+    ],
+    "forbid": [
+      "other-regions-and-guidance#veridia",
+      "other-regions-and-guidance#kestrel",
+      "other-regions-and-guidance#marrow",
+      "solana-briefing-pack#2.1",
+      "solana-briefing-pack#4.1",
+      "solana-briefing-pack#4.4"
+    ]
+  },
+  {
+    "id": "new-lorries",
+    "set": "held-out",
+    "briefing": "Solana is a fictional coastal region with high youth unemployment, unreliable transport between rural communities and urban markets, and increasing seasonal flooding. Local authorities have limited funding and need three practical priorities for the next two years.",
+    "priorities": [
+      "Help young people into work through training with local employers",
+      "Keep rural communities connected to markets all year",
+      "Reduce the damage and disruption caused by seasonal flooding"
+    ],
+    "question": "Were the lorries running full?",
+    "expect": [
+      "solana-market-access-trial#shared-transport-schedule"
+    ],
+    "acceptable": [
+      "solana-briefing-pack#3/seasonal-road-closures",
+      "solana-briefing-pack#3/route-maintenance-versus-new-construction",
+      "solana-briefing-pack#7/transport"
+    ],
+    "forbid": [
+      "other-regions-and-guidance#veridia",
+      "other-regions-and-guidance#kestrel",
+      "other-regions-and-guidance#marrow",
+      "solana-briefing-pack#2.1",
+      "solana-briefing-pack#4.1",
+      "solana-briefing-pack#4.4"
+    ]
+  },
+  {
+    "id": "new-stallholders",
+    "set": "held-out",
+    "briefing": "Solana is a fictional coastal region with high youth unemployment, unreliable transport between rural communities and urban markets, and increasing seasonal flooding. Local authorities have limited funding and need three practical priorities for the next two years.",
+    "priorities": [
+      "Help young people into work through training with local employers",
+      "Keep rural communities connected to markets all year",
+      "Reduce the damage and disruption caused by seasonal flooding"
+    ],
+    "question": "What do market stallholders say about losing stock?",
+    "expect": [
+      "solana-briefing-pack#annex-a"
+    ],
+    "acceptable": [
+      "solana-briefing-pack#4.2",
+      "solana-briefing-pack#4.3",
+      "solana-briefing-pack#7/flooding",
+      "solana-briefing-pack#3/market-access-survey",
+      "solana-market-access-trial#shared-cold-storage-trial"
+    ],
+    "forbid": [
+      "other-regions-and-guidance#veridia",
+      "other-regions-and-guidance#kestrel",
+      "other-regions-and-guidance#marrow",
+      "solana-briefing-pack#2.1",
+      "solana-briefing-pack#4.1",
+      "solana-briefing-pack#4.4"
+    ]
+  },
+  {
+    "id": "new-small-start",
+    "set": "held-out",
+    "briefing": "Solana is a fictional coastal region with high youth unemployment, unreliable transport between rural communities and urban markets, and increasing seasonal flooding. Local authorities have limited funding and need three practical priorities for the next two years.",
+    "priorities": [
+      "Help young people into work through training with local employers",
+      "Keep rural communities connected to markets all year",
+      "Reduce the damage and disruption caused by seasonal flooding"
+    ],
+    "question": "Is there money for something small that can grow later?",
+    "expect": [
+      "solana-briefing-pack#6/budget-outlook-2025-2027"
+    ],
+    "acceptable": [],
+    "forbid": [
+      "other-regions-and-guidance#veridia",
+      "other-regions-and-guidance#kestrel",
+      "other-regions-and-guidance#marrow",
+      "solana-briefing-pack#2.1",
+      "solana-briefing-pack#4.1",
+      "solana-briefing-pack#4.4"
+    ]
+  },
+  {
+    "id": "new-doctors-and-work",
+    "set": "held-out",
+    "briefing": "Solana is a fictional coastal region with high youth unemployment, unreliable transport between rural communities and urban markets, and increasing seasonal flooding. Local authorities have limited funding and need three practical priorities for the next two years.",
+    "priorities": [
+      "Share doctors between clinics",
+      "Give school leavers paid placements"
+    ],
+    "expect": [
+      "solana-briefing-pack#7/health",
+      "solana-briefing-pack#2.3"
+    ],
+    "acceptable": [
+      "solana-briefing-pack#5",
+      "solana-briefing-pack#6/budget-outlook-2025-2027",
+      "solana-briefing-pack#2.2",
+      "solana-briefing-pack#2.4",
+      "solana-briefing-pack#7/jobs"
+    ],
+    "forbid": [
+      "other-regions-and-guidance#veridia",
+      "other-regions-and-guidance#kestrel",
+      "other-regions-and-guidance#marrow",
+      "solana-briefing-pack#2.1",
+      "solana-briefing-pack#4.1",
+      "solana-briefing-pack#4.4"
+    ]
+  },
+  {
+    "id": "new-ferry",
+    "set": "held-out",
+    "briefing": "The Kestrel Islands lose contact with the mainland when boats are cancelled.",
+    "expect": [
+      "other-regions-and-guidance#kestrel-islands/transport"
+    ],
+    "acceptable": [],
+    "forbid": [
+      "solana-briefing-pack#",
+      "solana-market-access-trial#",
+      "other-regions-and-guidance#veridia",
+      "other-regions-and-guidance#marrow"
+    ]
+  },
+  {
+    "id": "new-compare-jobs",
+    "set": "held-out",
+    "briefing": "Solana is a fictional coastal region with high youth unemployment, unreliable transport between rural communities and urban markets, and increasing seasonal flooding. Local authorities have limited funding and need three practical priorities for the next two years.",
+    "priorities": [
+      "Help young people into work through training with local employers",
+      "Keep rural communities connected to markets all year",
+      "Reduce the damage and disruption caused by seasonal flooding"
+    ],
+    "question": "What does Veridia do for young people out of work?",
+    "expect": [
+      "other-regions-and-guidance#veridia/jobs"
+    ],
+    "acceptable": [
+      "solana-briefing-pack#2.2",
+      "solana-briefing-pack#2.3",
+      "solana-briefing-pack#2.4",
+      "solana-briefing-pack#7/jobs"
+    ],
+    "forbid": [
+      "solana-briefing-pack#2.1",
+      "other-regions-and-guidance#kestrel",
+      "other-regions-and-guidance#marrow"
+    ]
+  }
+]

@@ -1,0 +1,3 @@
+* text=auto
+# The two assignment documents are kept byte for byte.
+data/corpus/* -text
